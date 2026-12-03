@@ -297,6 +297,68 @@
       text-decoration: underline;
     }
 
+    /* ACADEMIC & RESEARCH PROFILES — ORCID */
+    .academic-profiles {
+      text-align: center;
+    }
+
+    .academic-profiles h2 {
+      margin-bottom: 20px;
+    }
+
+    .orcid-profile-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 12px 20px;
+      border: 1px solid #e5e5e5;
+      border-radius: 10px;
+      color: #222;
+      text-decoration: none;
+      transition: transform 0.25s ease,
+                  border-color 0.25s ease,
+                  box-shadow 0.25s ease;
+    }
+
+    .orcid-profile-link:hover {
+      transform: translateY(-3px);
+      border-color: #A6CE39;
+      box-shadow: 0 5px 14px rgba(166, 206, 57, 0.18);
+    }
+
+    .orcid-logo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      width: 35px;
+      height: 35px;
+      background: #A6CE39;
+      color: white;
+      border-radius: 50%;
+      font-size: 18px;
+      font-weight: bold;
+      letter-spacing: -1px;
+    }
+
+    .orcid-details {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      line-height: 1.5;
+    }
+
+    .orcid-details strong {
+      color: #0b5d7a;
+      font-size: 16px;
+    }
+
+    .orcid-details small {
+      color: #666;
+      font-size: 13px;
+    }
+
     /* FACEBOOK ICON */
     .social-links {
       display: flex;
@@ -313,11 +375,30 @@
       height: 42px;
       border-radius: 50%;
       text-decoration: none;
-      transition: transform 0.2s ease;
+      cursor: pointer;
+      animation: facebook-float 2.8s ease-in-out infinite;
+      transition: transform 0.3s ease,
+                  box-shadow 0.3s ease;
+    }
+
+    @keyframes facebook-float {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-5px);
+      }
     }
 
     .social-links a:hover {
-      transform: scale(1.12);
+      animation-play-state: paused;
+      transform: scale(1.18);
+      box-shadow: 0 5px 16px rgba(24, 119, 242, 0.35);
+    }
+
+    .social-links a:active {
+      animation-play-state: paused;
+      transform: scale(0.93);
     }
 
     .social-links svg {
@@ -1043,6 +1124,10 @@
         transition: none;
       }
 
+      .social-links a {
+        animation: none;
+      }
+
       .message-button,
       .camera-icon,
       .camera-icon::after {
@@ -1267,6 +1352,27 @@
         📷
       </a>
     </div>
+  </section>
+
+  <!-- ACADEMIC & RESEARCH PROFILES -->
+  <section id="academic-profiles" class="academic-profiles">
+    <h2>Academic &amp; Research Profiles</h2>
+
+    <a
+      href="https://orcid.org/0009-0000-9749-9028"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="orcid-profile-link"
+      aria-label="View my ORCID researcher profile"
+      title="View ORCID Profile">
+
+      <span class="orcid-logo" aria-hidden="true">iD</span>
+
+      <span class="orcid-details">
+        <strong>ORCID</strong>
+        <small>0009-0000-9749-9028</small>
+      </span>
+    </a>
   </section>
 
   <!-- EDUCATION, WORK & BIRTHDAY -->
