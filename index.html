@@ -297,6 +297,40 @@
       text-decoration: underline;
     }
 
+    /* FACEBOOK ICON */
+    .social-links {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: -15px auto 35px;
+    }
+
+    .social-links a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      text-decoration: none;
+      transition: transform 0.2s ease;
+    }
+
+    .social-links a:hover {
+      transform: scale(1.12);
+    }
+
+    .social-links svg {
+      display: block;
+      width: 42px;
+      height: 42px;
+    }
+
+    .social-links a:focus-visible {
+      outline: 2px solid #0b5d7a;
+      outline-offset: 4px;
+    }
+
     /* BIRTHDAY ICON */
     .birthday-icon {
       display: inline-block;
@@ -1004,7 +1038,8 @@
       .birthday-icon,
       .footer-story-icon a,
       .youtube-icon,
-      nav .messenger-nav {
+      nav .messenger-nav,
+      .social-links a {
         transition: none;
       }
 
@@ -1275,6 +1310,29 @@
       </div>
     </div>
   </section>
+
+  <!-- FACEBOOK ICON -->
+  <div class="social-links">
+    <a
+      href="https://www.facebook.com/reynpandey123/"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Visit Reyn Pandey on Facebook"
+      title="Facebook">
+
+      <svg
+        viewBox="0 0 48 48"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true">
+
+        <circle cx="24" cy="24" r="23" fill="#1877F2"/>
+
+        <path
+          fill="#FFFFFF"
+          d="M27.2 40V26.1h4.7l.7-5.4h-5.4v-3.5c0-1.6.5-2.7 2.7-2.7h2.9v-4.8c-.5-.1-2.2-.2-4.1-.2-4.1 0-6.9 2.5-6.9 7.1v4.1h-4.6v5.4h4.6V40h5.4Z"/>
+      </svg>
+    </a>
+  </div>
 
   <!-- VIDEOS -->
   <section id="videos">
