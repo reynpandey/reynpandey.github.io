@@ -1,109 +1,239 @@
-<!DOCTYPE html><html lang="en"><head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Humanity ❤️ | Dr Reyn Pandey</title>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="description" content="Humanity, kindness, compassion and making a positive difference in people's lives.">
+<title>Humanity ❤️ | Dr Reyn Pandey</title>
+
+<meta name="description"
+content="A space dedicated to humanity, kindness, compassion and making a positive difference in people's lives.">
 
 <style>
-    * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-    }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-    body {
-        font-family: Arial, sans-serif;
-        background: #f8f9fc;
-        color: #333;
-        min-height: 100vh;
-    }
+html {
+    scroll-behavior: smooth;
+}
 
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f8f9fc, #fff5f5);
+    color: #333;
+    min-height: 100vh;
+}
+
+/* Header */
+
+header {
+    text-align: center;
+    padding: 65px 20px 35px;
+    animation: fadeIn 1.2s ease;
+}
+
+h1 {
+    font-size: 43px;
+    color: #222;
+    margin-bottom: 18px;
+    letter-spacing: 1px;
+}
+
+.heart {
+    display: inline-block;
+    color: #e63946;
+    animation: heartbeat 1.5s infinite;
+}
+
+.intro {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.9;
+    max-width: 650px;
+    margin: auto;
+}
+
+/* Humanity illustration */
+
+.illustration {
+    text-align: center;
+    margin: 25px auto 35px;
+    animation: fadeIn 1.8s ease;
+}
+
+.illustration img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+/* Main section */
+
+main {
+    max-width: 750px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 21px;
+    margin-bottom: 25px;
+    color: #444;
+}
+
+.link-card {
+    display: block;
+    background: rgba(255,255,255,0.9);
+    padding: 24px;
+    margin-bottom: 17px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: #333;
+    border: 1px solid #eee;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.025);
+    transition: all 0.35s ease;
+}
+
+.link-card:hover {
+    transform: translateY(-5px);
+    border-color: #e63946;
+    box-shadow: 0 9px 25px rgba(230,57,70,0.10);
+}
+
+.link-card h2 {
+    font-size: 19px;
+    margin-bottom: 9px;
+    color: #333;
+}
+
+.link-card p {
+    font-size: 14px;
+    color: #777;
+    line-height: 1.7;
+}
+
+/* Message */
+
+.message {
+    text-align: center;
+    max-width: 650px;
+    margin: 45px auto;
+    padding: 25px;
+    color: #666;
+    font-size: 15px;
+    line-height: 1.9;
+    font-style: italic;
+}
+
+/* Back button */
+
+.back {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.back a {
+    display: inline-block;
+    color: #e63946;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back a:hover {
+    transform: translateX(-4px);
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 25px 15px;
+    color: #888;
+    font-size: 13px;
+    border-top: 1px solid #eee;
+    margin-top: 35px;
+}
+
+/* Animations */
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    15% {
+        transform: scale(1.2);
+    }
+    30% {
+        transform: scale(1);
+    }
+    45% {
+        transform: scale(1.15);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
     header {
-        text-align: center;
-        padding: 60px 20px 35px;
+        padding: 50px 20px 25px;
     }
 
     h1 {
-        font-size: 42px;
-        color: #222;
-        margin-bottom: 15px;
-    }
-
-    .heart {
-        color: #e63946;
+        font-size: 34px;
     }
 
     .intro {
-        font-size: 16px;
-        color: #666;
-        line-height: 1.8;
-        max-width: 650px;
-        margin: auto;
+        font-size: 15px;
+    }
+
+    .illustration img {
+        width: 125px;
+        height: 125px;
     }
 
     main {
-        max-width: 750px;
-        margin: 25px auto;
-        padding: 20px;
+        padding: 15px;
     }
 
     .link-card {
-        display: block;
-        background: white;
-        padding: 22px;
-        margin-bottom: 16px;
-        border-radius: 12px;
-        text-decoration: none;
-        color: #333;
-        border: 1px solid #eee;
-        transition: 0.3s;
+        padding: 20px;
     }
+}
 
-    .link-card:hover {
-        transform: translateY(-3px);
-        border-color: #e63946;
-        box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
     }
-
-    .link-card h2 {
-        font-size: 19px;
-        margin-bottom: 7px;
-    }
-
-    .link-card p {
-        font-size: 14px;
-        color: #777;
-        line-height: 1.6;
-    }
-
-    .back {
-        text-align: center;
-        margin: 40px 0;
-    }
-
-    .back a {
-        color: #e63946;
-        text-decoration: none;
-        font-weight: bold;
-    }
-
-    footer {
-        text-align: center;
-        padding: 25px;
-        color: #888;
-        font-size: 13px;
-    }
-
-    @media (max-width: 600px) {
-        h1 {
-            font-size: 32px;
-        }
-    }
+}
 </style>
+</head>
 
-</head><body><header>
+<body>
 
-    <h1>Humanity <span class="heart">♥</span></h1>
+<header>
+    <h1>
+        Humanity <span class="heart">♥</span>
+    </h1>
 
     <p class="intro">
         Humanity is expressed through kindness, compassion,
@@ -111,12 +241,21 @@
         Small acts of kindness can make a meaningful
         difference in someone's life.
     </p>
-
 </header>
+
+<!-- Humanity illustration -->
+<div class="illustration">
+    <img src="humanity.png"
+         alt="Symbol of humanity, compassion and togetherness">
+</div>
 
 <main>
 
-    <!-- Add your external website links here -->
+    <h2 class="section-title">
+        A little kindness can change a life.
+    </h2>
+
+    <!-- Replace these links with your actual websites -->
 
     <a href="YOUR_WEBSITE_LINK_1"
        target="_blank"
@@ -125,7 +264,6 @@
 
         <h2>Website Name 1 ↗</h2>
         <p>Explore this humanitarian initiative.</p>
-
     </a>
 
     <a href="YOUR_WEBSITE_LINK_2"
@@ -135,7 +273,6 @@
 
         <h2>Website Name 2 ↗</h2>
         <p>Learn more about this organization.</p>
-
     </a>
 
     <a href="YOUR_WEBSITE_LINK_3"
@@ -145,10 +282,14 @@
 
         <h2>Website Name 3 ↗</h2>
         <p>Discover opportunities to make a difference.</p>
-
     </a>
 
 </main>
+
+<div class="message">
+    "The smallest act of kindness is worth more
+    than the grandest intention."
+</div>
 
 <div class="back">
     <a href="index.html">← Back to Home</a>
