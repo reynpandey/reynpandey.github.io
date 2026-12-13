@@ -1021,6 +1021,30 @@
       outline-offset: 4px;
     }
 
+    /* HUMANITY LINK */
+    .humanity-link {
+      display: inline-block;
+      margin-top: 12px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: opacity 0.2s ease;
+    }
+
+    .humanity-link:hover {
+      opacity: 0.8;
+      text-decoration: underline;
+    }
+
+    .humanity-link:focus-visible {
+      outline: 2px solid white;
+      outline-offset: 4px;
+    }
+
+    .humanity-link span {
+      color: #ff6b81;
+    }
+
     /* MOBILE */
     @media (max-width: 600px) {
       header {
@@ -1656,6 +1680,19 @@
     </div>
 
     <p>© 2026 Dr. Reyn Pandey. All rights reserved.</p>
+
+    <!-- HUMANITY LINK -->
+    <p>
+      <a
+        href="https://www.facebook.com/reel/1709645611166430"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="humanity-link"
+        aria-label="Visit Humanity Facebook Reel"
+        title="Humanity">
+        Humanity <span>♥</span>
+      </a>
+    </p>
   </footer>
 
   <!-- BIRTHDAY BUTTON FUNCTION -->
