@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -1021,19 +1020,42 @@
       outline-offset: 4px;
     }
 
-    /* HUMANITY LINK */
+    /* HUMANITY LINK — WHITE TEXT, RED HEART */
     .humanity-link {
       display: inline-block;
       margin-top: 12px;
-      color: white;
+      color: #ffffff;
+      text-align: center;
       text-decoration: none;
-      font-weight: bold;
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      animation: humanityPulse 2s ease-in-out infinite;
+      transform-origin: center;
       transition: opacity 0.2s ease;
     }
 
+    .humanity-link span {
+      color: #e63946;
+      display: inline-block;
+    }
+
+    @keyframes humanityPulse {
+      0%, 100% {
+        transform: scale(1);
+        opacity: 0.85;
+      }
+      50% {
+        transform: scale(1.10);
+        opacity: 1;
+      }
+    }
+
     .humanity-link:hover {
-      opacity: 0.8;
       text-decoration: underline;
+      text-underline-offset: 4px;
+      animation-play-state: paused;
+      opacity: 0.9;
     }
 
     .humanity-link:focus-visible {
@@ -1041,8 +1063,12 @@
       outline-offset: 4px;
     }
 
-    .humanity-link span {
-      color: #ff6b81;
+    /* COPYRIGHT */
+    .copyright {
+      margin-top: 8px;
+      font-size: 14px;
+      color: white;
+      text-align: center;
     }
 
     /* MOBILE */
@@ -1123,6 +1149,10 @@
         max-width: 100%;
       }
 
+      .humanity-link {
+        font-size: 18px;
+      }
+
       /* TWO COLUMNS ON MOBILE */
       .photo-gallery-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1181,6 +1211,10 @@
 
       .photo-gallery-item img {
         transition: none;
+      }
+
+      .humanity-link {
+        animation: none;
       }
     }
   </style>
@@ -1679,9 +1713,7 @@
       </a>
     </div>
 
-    <p>© 2026 Dr. Reyn Pandey. All rights reserved.</p>
-
-    <!-- HUMANITY LINK -->
+    <!-- HUMANITY — CENTRED ABOVE COPYRIGHT -->
     <p>
       <a
         href="https://www.facebook.com/reel/1709645611166430"
@@ -1690,9 +1722,15 @@
         class="humanity-link"
         aria-label="Visit Humanity Facebook Reel"
         title="Humanity">
-        Humanity <span>♥</span>
+        Humanity <span>❤️</span>
       </a>
     </p>
+
+    <!-- COPYRIGHT -->
+    <p class="copyright">
+      © 2026 Dr. Reyn Pandey. All rights reserved.
+    </p>
+
   </footer>
 
   <!-- BIRTHDAY BUTTON FUNCTION -->
