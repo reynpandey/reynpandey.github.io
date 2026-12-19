@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -1071,6 +1072,34 @@
       text-align: center;
     }
 
+    /* BACKGROUND MUSIC BUTTON */
+    .music-button {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 9999;
+      background: #0b5d7a;
+      color: white;
+      border: 1px solid rgba(255,255,255,0.3);
+      padding: 11px 17px;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: bold;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .music-button:hover {
+      background: #168aad;
+      transform: translateY(-2px);
+    }
+
+    .music-button:focus-visible {
+      outline: 2px solid #0b5d7a;
+      outline-offset: 4px;
+    }
+
     /* MOBILE */
     @media (max-width: 600px) {
       header {
@@ -1158,6 +1187,12 @@
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 10px;
       }
+
+      .music-button {
+        bottom: 15px;
+        right: 15px;
+        padding: 10px 15px;
+      }
     }
 
     /* ACCESSIBILITY */
@@ -1215,6 +1250,10 @@
 
       .humanity-link {
         animation: none;
+      }
+
+      .music-button {
+        transition: none;
       }
     }
   </style>
@@ -1733,8 +1772,24 @@
 
   </footer>
 
-  <!-- BIRTHDAY BUTTON FUNCTION -->
+  <!-- BACKGROUND PIANO MUSIC -->
+  <audio id="background-music" loop preload="auto">
+    <source src="piano.mp3" type="audio/mpeg">
+    Your browser does not support audio playback.
+  </audio>
+
+  <!-- FLOATING MUSIC CONTROL -->
+  <button
+    type="button"
+    id="music-button"
+    class="music-button"
+    aria-label="Play background music">
+    ▶ Play Music
+  </button>
+
+  <!-- BIRTHDAY AND MUSIC FUNCTIONS -->
   <script>
+    /* BIRTHDAY BUTTON */
     const birthdayButton =
       document.getElementById("birthday-button");
 
@@ -1751,6 +1806,55 @@
         String(isOpening)
       );
     });
+
+    /* BACKGROUND PIANO MUSIC */
+    const music =
+      document.getElementById("background-music");
+
+    const musicButton =
+      document.getElementById("music-button");
+
+    function updateMusicButton() {
+      if (music.paused) {
+        musicButton.textContent = "▶ Play Music";
+        musicButton.setAttribute(
+          "aria-label",
+          "Play background music"
+        );
+      } else {
+        musicButton.textContent = "❚❚ Pause Music";
+        musicButton.setAttribute(
+          "aria-label",
+          "Pause background music"
+        );
+      }
+    }
+
+    /* TRY TO START MUSIC WHEN WEBSITE OPENS */
+    music.play().then(() => {
+      updateMusicButton();
+    }).catch(() => {
+      /* Browser may block automatic sound */
+      updateMusicButton();
+    });
+
+    /* PLAY OR PAUSE MUSIC MANUALLY */
+    musicButton.addEventListener("click", function () {
+      if (music.paused) {
+        music.play().then(() => {
+          updateMusicButton();
+        }).catch(() => {
+          updateMusicButton();
+        });
+      } else {
+        music.pause();
+        updateMusicButton();
+      }
+    });
+
+    music.addEventListener("play", updateMusicButton);
+    music.addEventListener("pause", updateMusicButton);
+    music.addEventListener("ended", updateMusicButton);
   </script>
 
 </body>
