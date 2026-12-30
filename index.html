@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -357,6 +356,109 @@
     .orcid-details small {
       color: #666;
       font-size: 13px;
+    }
+
+    /* IN THE MEDIA */
+    .media-section {
+      max-width: 900px;
+    }
+
+    /* HEADING WITH ICON ON THE RIGHT */
+    .media-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+
+    .media-heading h2 {
+      color: #0b5d7a;
+      font-size: 28px;
+      margin: 0;
+    }
+
+    .media-heading-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    /* MEDIA ARTICLE CARD */
+    .media-card {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 16px;
+      background: #f5f8fb;
+      border: 1px solid #e8eef2;
+      border-radius: 12px;
+      text-decoration: none;
+      color: #222;
+      transition: transform 0.25s ease,
+                  box-shadow 0.25s ease,
+                  border-color 0.25s ease;
+    }
+
+    .media-card:hover {
+      transform: translateY(-3px);
+      border-color: #b8dce8;
+      box-shadow: 0 5px 16px rgba(11, 93, 122, 0.12);
+    }
+
+    .media-card-image {
+      width: 150px;
+      height: 115px;
+      flex-shrink: 0;
+      object-fit: cover;
+      border-radius: 9px;
+    }
+
+    .media-card-content {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .media-card-label {
+      display: inline-block;
+      margin-bottom: 7px;
+      color: #168aad;
+      font-size: 12px;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .media-card-content h3 {
+      color: #0b5d7a;
+      font-size: 19px;
+      line-height: 1.5;
+      margin-bottom: 7px;
+    }
+
+    .media-card-content p {
+      color: #555;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .media-read-link {
+      display: inline-block;
+      color: #0b5d7a;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .media-card:hover .media-read-link {
+      color: #168aad;
+      text-decoration: underline;
+    }
+
+    .media-card:focus-visible {
+      outline: 2px solid #0b5d7a;
+      outline-offset: 4px;
     }
 
     /* FACEBOOK ICON */
@@ -1182,6 +1284,33 @@
         font-size: 18px;
       }
 
+      /* MEDIA CARD ON MOBILE */
+      .media-card {
+        gap: 12px;
+        padding: 12px;
+      }
+
+      .media-card-image {
+        width: 105px;
+        height: 105px;
+      }
+
+      .media-card-content h3 {
+        font-size: 16px;
+      }
+
+      .media-card-content p {
+        font-size: 13px;
+      }
+
+      .media-heading h2 {
+        font-size: 25px;
+      }
+
+      .media-heading-icon {
+        font-size: 27px;
+      }
+
       /* TWO COLUMNS ON MOBILE */
       .photo-gallery-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1253,6 +1382,10 @@
       }
 
       .music-button {
+        transition: none;
+      }
+
+      .media-card {
         transition: none;
       }
     }
@@ -1449,6 +1582,57 @@
         📷
       </a>
     </div>
+  </section>
+
+  <!-- IN THE MEDIA -->
+  <section id="media" class="media-section">
+
+    <div class="media-heading">
+      <h2>In the Media</h2>
+
+      <span
+        class="media-heading-icon"
+        role="img"
+        aria-label="Newspaper">
+        📰
+      </span>
+    </div>
+
+    <a
+      href="https://www.swasthyapage.com/detail/43767"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="media-card"
+      aria-label="Read my published article on Perniosis on Swasthya Page">
+
+      <img
+        src="swasthyapage-perniosis.webp"
+        alt="Article about Perniosis published on Swasthya Page"
+        class="media-card-image"
+        loading="lazy">
+
+      <div class="media-card-content">
+
+        <span class="media-card-label">
+          Published Article
+        </span>
+
+        <h3>
+          जाडोमा औँला सुन्निने, चिलाउने र दुख्ने समस्या : पर्नियोसिस
+        </h3>
+
+        <p>
+          An informative article about Perniosis, its symptoms,
+          causes and management during cold weather.
+        </p>
+
+        <span class="media-read-link">
+          Read Article ↗
+        </span>
+
+      </div>
+    </a>
+
   </section>
 
   <!-- ACADEMIC & RESEARCH PROFILES -->
